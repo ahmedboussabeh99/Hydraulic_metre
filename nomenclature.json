@@ -1,0 +1,106 @@
+{
+  "ventouse": {
+    "description": "Ouvrage de ventouse pour purge d'air automatique",
+    "pieces": [
+      { "designation": "Té à brides",               "unite": "U",  "quantite_base": 1 },
+      { "designation": "Vanne d'isolement à brides", "unite": "U",  "quantite_base": 1 },
+      { "designation": "Ventouse tri-fonctionnelle", "unite": "U",  "quantite_base": 1 },
+      { "designation": "Bride pleine DN conduite",   "unite": "U",  "quantite_base": 2 },
+      { "designation": "Joint plat EPDM",            "unite": "U",  "quantite_base": 4 },
+      { "designation": "Boulonnerie acier inox",     "unite": "JEU","quantite_base": 4 },
+      { "designation": "Regard béton armé 1x1m",     "unite": "U",  "quantite_base": 1 },
+      { "designation": "Couvercle fonte",            "unite": "U",  "quantite_base": 1 }
+    ]
+  },
+  "vidange": {
+    "description": "Ouvrage de vidange / purge de fond",
+    "pieces": [
+      { "designation": "Té à brides",                 "unite": "U",  "quantite_base": 1 },
+      { "designation": "Vanne de vidange à brides",   "unite": "U",  "quantite_base": 1 },
+      { "designation": "Raccord DN sortie",           "unite": "U",  "quantite_base": 1 },
+      { "designation": "Coude 90° à brides",          "unite": "U",  "quantite_base": 1 },
+      { "designation": "Bride pleine DN conduite",    "unite": "U",  "quantite_base": 2 },
+      { "designation": "Joint plat EPDM",             "unite": "U",  "quantite_base": 4 },
+      { "designation": "Boulonnerie acier inox",      "unite": "JEU","quantite_base": 4 },
+      { "designation": "Tuyau PVC vidange L=5m",      "unite": "ML", "quantite_base": 5 },
+      { "designation": "Regard béton armé 1.2x1.2m", "unite": "U",  "quantite_base": 1 },
+      { "designation": "Couvercle fonte",             "unite": "U",  "quantite_base": 1 }
+    ]
+  },
+  "prise": {
+    "description": "Prise en charge sur conduite principale",
+    "pieces": [
+      { "designation": "Collier de prise en charge",  "unite": "U",  "quantite_base": 1 },
+      { "designation": "Vanne d'arrêt à brides",      "unite": "U",  "quantite_base": 1 },
+      { "designation": "Compteur d'eau",              "unite": "U",  "quantite_base": 1 },
+      { "designation": "Clapet anti-retour",          "unite": "U",  "quantite_base": 1 },
+      { "designation": "Raccord union",               "unite": "U",  "quantite_base": 2 },
+      { "designation": "Joint plat EPDM",             "unite": "U",  "quantite_base": 4 },
+      { "designation": "Boulonnerie acier inox",      "unite": "JEU","quantite_base": 2 },
+      { "designation": "Regard béton armé 0.8x0.8m", "unite": "U",  "quantite_base": 1 },
+      { "designation": "Couvercle fonte",             "unite": "U",  "quantite_base": 1 }
+    ]
+  },
+  "coude": {
+    "description": "Ouvrage de coude / changement de direction",
+    "pieces": [
+      { "designation": "Coude 45° à brides",       "unite": "U",  "quantite_base": 1 },
+      { "designation": "Bride plate à souder",     "unite": "U",  "quantite_base": 2 },
+      { "designation": "Joint plat EPDM",          "unite": "U",  "quantite_base": 2 },
+      { "designation": "Boulonnerie acier inox",   "unite": "JEU","quantite_base": 2 },
+      { "designation": "Béton de butée",           "unite": "M3", "quantite_base": 1 }
+    ]
+  },
+  "te": {
+    "description": "Ouvrage de branchement en té",
+    "pieces": [
+      { "designation": "Té à brides égal",         "unite": "U",  "quantite_base": 1 },
+      { "designation": "Bride plate à souder",     "unite": "U",  "quantite_base": 3 },
+      { "designation": "Vanne d'arrêt aval",       "unite": "U",  "quantite_base": 1 },
+      { "designation": "Joint plat EPDM",          "unite": "U",  "quantite_base": 6 },
+      { "designation": "Boulonnerie acier inox",   "unite": "JEU","quantite_base": 6 },
+      { "designation": "Béton de butée",           "unite": "M3", "quantite_base": 1 }
+    ]
+  },
+  "reducteur": {
+    "description": "Réducteur de pression / changement de diamètre",
+    "pieces": [
+      { "designation": "Réducteur concentrique à brides","unite": "U",  "quantite_base": 1 },
+      { "designation": "Vanne amont",               "unite": "U",  "quantite_base": 1 },
+      { "designation": "Vanne aval",                "unite": "U",  "quantite_base": 1 },
+      { "designation": "Manomètre",                 "unite": "U",  "quantite_base": 2 },
+      { "designation": "Bride plate à souder",      "unite": "U",  "quantite_base": 4 },
+      { "designation": "Joint plat EPDM",           "unite": "U",  "quantite_base": 4 },
+      { "designation": "Boulonnerie acier inox",    "unite": "JEU","quantite_base": 4 },
+      { "designation": "Regard béton armé 1.5x1.5m","unite": "U",  "quantite_base": 1 },
+      { "designation": "Couvercle fonte",           "unite": "U",  "quantite_base": 1 }
+    ]
+  },
+  "comptage": {
+    "description": "Station de comptage / mesure de débit",
+    "pieces": [
+      { "designation": "Compteur électromagnétique","unite": "U",  "quantite_base": 1 },
+      { "designation": "Vanne amont à brides",      "unite": "U",  "quantite_base": 1 },
+      { "designation": "Vanne aval à brides",       "unite": "U",  "quantite_base": 1 },
+      { "designation": "By-pass avec vanne",        "unite": "U",  "quantite_base": 1 },
+      { "designation": "Filtre à tamis",            "unite": "U",  "quantite_base": 1 },
+      { "designation": "Raccord union démontable",  "unite": "U",  "quantite_base": 2 },
+      { "designation": "Bride plate à souder",      "unite": "U",  "quantite_base": 6 },
+      { "designation": "Joint plat EPDM",           "unite": "U",  "quantite_base": 6 },
+      { "designation": "Boulonnerie acier inox",    "unite": "JEU","quantite_base": 6 },
+      { "designation": "Regard béton armé 2x2m",   "unite": "U",  "quantite_base": 1 },
+      { "designation": "Couvercle fonte double",   "unite": "U",  "quantite_base": 1 }
+    ]
+  },
+  "coupure": {
+    "description": "Ouvrage de coupure / vanne de sectionnement",
+    "pieces": [
+      { "designation": "Vanne de sectionnement à brides","unite": "U",  "quantite_base": 1 },
+      { "designation": "Bride plate à souder",           "unite": "U",  "quantite_base": 2 },
+      { "designation": "Joint plat EPDM",                "unite": "U",  "quantite_base": 2 },
+      { "designation": "Boulonnerie acier inox",         "unite": "JEU","quantite_base": 2 },
+      { "designation": "Regard béton armé 1x1m",         "unite": "U",  "quantite_base": 1 },
+      { "designation": "Couvercle fonte",                "unite": "U",  "quantite_base": 1 }
+    ]
+  }
+}
